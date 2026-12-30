@@ -4,4 +4,24 @@
 
 Premium digital slop, made purely for fun.
 
-Official repository of AiSlop Game Studios.
+Official repository of AiSlop Game Studios: https://aislopgamestudios.github.io/
+
+## How the games list works
+
+The homepage builds its games carousel automatically from the GitHub API.
+It lists **only** public, non-fork, non-archived repositories owned by the
+[AiSlopGameStudios](https://github.com/AiSlopGameStudios) organization,
+excluding this site repository itself. Games hosted under other accounts
+never appear on the homepage.
+
+To publish a game on the homepage:
+
+1. Create the game repository inside the AiSlopGameStudios organization,
+   or transfer an existing repository into it.
+2. Write a short repository description and add topics: they become the
+   card text on the homepage.
+3. Enable GitHub Pages for the game repository, or set its homepage URL:
+   that becomes the card's **Play now** button. Without either, the card
+   shows as "In development" and links only to the repository.
+
+The card cover uses the repository's GitHub social preview image.
