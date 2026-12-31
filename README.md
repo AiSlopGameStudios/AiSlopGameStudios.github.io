@@ -4,6 +4,8 @@
 
 Premium digital slop, made purely for fun.
 
+[![🥟 Buy me a Panzerotto](https://img.shields.io/badge/Buy_me_a_Panzerotto-7cfc3a?style=for-the-badge&logo=buymeacoffee&logoColor=0b1026)](https://buymeacoffee.com/sciascillo)
+
 Official repository of AiSlop Game Studios: https://aislopgamestudios.github.io/
 
 ## How the games list works
